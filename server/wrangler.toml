@@ -1,0 +1,34 @@
+#:schema node_modules/@deco/workers-runtime/config-schema.json
+name = "feriados-nacionais-banking"
+main = "main.ts"
+compatibility_date = "2025-06-17"
+compatibility_flags = [ "nodejs_compat" ]
+scope = "juliana-deco-camp"
+
+[assets]
+directory = "./view-build"
+binding = "ASSETS"
+
+[deco]
+workspace = "juliana-deco-camp"
+enable_workflows = true
+local = false
+
+[[deco.bindings]]
+name = "GOOGLE_CALENDAR"
+type = "mcp"
+integration_id = "i:a785b33a-23f1-4ea9-9cff-dfee270c5061"
+
+[[migrations]]
+tag = "v1"
+new_classes = [ "Workflow" ]
+
+[durable_objects]
+[[durable_objects.bindings]]
+name = "DECO_CHAT_WORKFLOW_DO"
+class_name = "Workflow"
+
+[[rules]]
+type = "Text"
+globs = [ "**/*.sql" ]
+fallthrough = true

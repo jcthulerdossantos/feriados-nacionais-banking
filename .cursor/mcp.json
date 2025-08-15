@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "feriados-nacionais-banking": {
+      "type": "http",
+      "url": "https://localhost-8c331d22.deco.host/mcp"
+    }
+  }
+}
