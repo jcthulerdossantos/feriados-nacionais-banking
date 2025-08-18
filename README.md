@@ -13,19 +13,6 @@ Sistema completo para consulta de feriados nacionais bancários oficiais da ANBI
 ### 📊 Tabela de Feriados Reativa
 - **Lista completa** de todos os feriados nacionais bancários do ano
 - **Atualização automática** baseada na data verificada pelo usuário
-- **13 feriados oficiais** incluindo:
-  - Confraternização Universal (01/01)
-  - Carnaval (segunda e terça)
-  - Paixão de Cristo
-  - Tiradentes (21/04)
-  - Dia do Trabalho (01/05)
-  - Corpus Christi
-  - Independência do Brasil (07/09)
-  - Nossa Senhora Aparecida (12/10)
-  - Finados (02/11)
-  - Proclamação da República (15/11)
-  - Dia Nacional de Zumbi e da Consciência Negra (20/11)
-  - Natal (25/12)
 
 ### 🔄 Sincronização Automática
 - **Estado reativo** entre verificador de data e tabela
@@ -42,25 +29,7 @@ Sistema completo para consulta de feriados nacionais bancários oficiais da ANBI
   - `GET_ALL_HOLIDAYS_FOR_YEAR`: Retorna todos os feriados de um ano
   - `BANK_HOLIDAY_DATE`: Busca data específica de um feriado
 
-### Frontend (React + TypeScript)
-- **React 18** com TypeScript
-- **TanStack Query** para gerenciamento de estado e cache
-- **Tailwind CSS** para estilização responsiva
-- **Shadcn/ui** para componentes consistentes
-- **TanStack Router** para navegação type-safe
-
-### Banco de Dados
-- **Drizzle ORM** com SQLite
-- **Cloudflare Durable Objects** para persistência
-- **Cache inteligente** com TTL de 24 horas para dados de feriados
-
-## 🚀 Instalação e Desenvolvimento
-
-### Pré-requisitos
-- Node.js >= 18.0.0
-- npm >= 8.0.0
-- Deno >= 2.0.0
-- Deco CLI: `deno install -Ar -g -n deco jsr:@deco/cli`
+### Produto Construído com deco.chat
 
 ### Configuração Inicial
 ```bash
@@ -104,26 +73,6 @@ npm run deploy       # Deploy para Cloudflare Workers
 - **URL Principal**: https://feriados-nacionais-banking.deco.page
 - **MCP Server**: Disponível para instalação em projetos Deco
 
-## 📱 Interface do Usuário
-
-### Layout Responsivo
-- **Duas colunas** em telas grandes (xl+)
-- **Coluna única** em dispositivos móveis
-- **Design limpo** com foco na usabilidade
-
-### Componentes Principais
-1. **Header** com título e descrição
-2. **Lembrete importante** sobre limitações da ferramenta
-3. **Verificador de data** (coluna esquerda)
-4. **Tabela de feriados** (coluna direita)
-5. **Footer** com informações da fonte
-
-### Experiência do Usuário
-- **Feedback visual claro** para resultados de verificação
-- **Cores semânticas**: Verde (é feriado), Cinza (não é feriado), Vermelho (erro)
-- **Loading states** durante verificações
-- **Validação em tempo real** de formato de data
-
 ## 🔧 Tecnologias e Dependências
 
 ### Core Dependencies
@@ -145,27 +94,6 @@ npm run deploy       # Deploy para Cloudflare Workers
   "@tanstack/react-query": "^4.29.0",
   "@tanstack/react-router": "^1.0.0"
 }
-```
-
-## 📋 Estrutura do Projeto
-
-```
-feriados-nacionais-banking/
-├── server/                 # Backend MCP Server
-│   ├── main.ts            # Entry point do servidor
-│   ├── tools.ts           # Definição das tools
-│   ├── views.ts           # Configuração das views
-│   ├── schema.ts          # Schema do banco de dados
-│   └── wrangler.toml      # Configuração Cloudflare
-├── view/                   # Frontend React
-│   ├── src/
-│   │   ├── components/    # Componentes UI
-│   │   ├── routes/        # Rotas da aplicação
-│   │   ├── lib/           # Hooks e utilitários
-│   │   └── main.tsx       # Entry point React
-│   └── package.json       # Dependências frontend
-├── package.json            # Workspace root
-└── README.md              # Esta documentação
 ```
 
 ## 🎯 Casos de Uso
@@ -212,28 +140,10 @@ feriados-nacionais-banking/
 - **Prettier** para formatação
 - **Conventional Commits** para mensagens de commit
 
-## 📄 Licença
-
-Este projeto está licenciado sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
-
 ## 🙏 Agradecimentos
 
 - **ANBIMA** pela disponibilização dos dados oficiais de feriados
 - **Deco** pela plataforma de desenvolvimento MCP
-- **Cloudflare** pela infraestrutura de Workers
-- **Comunidade open source** pelos projetos utilizados
-
-## 📞 Suporte
-
-### Issues e Bugs
-- **GitHub Issues**: [Reportar problema](https://github.com/seu-usuario/feriados-nacionais-banking/issues)
-- **Documentação**: Este README e código fonte
-- **Comunidade**: Discussões no GitHub
-
-### Contato
-- **Email**: seu-email@exemplo.com
-- **GitHub**: [@seu-usuario](https://github.com/seu-usuario)
-
 ---
 
 **🎯 Sistema completo e profissional para consulta de feriados bancários nacionais, desenvolvido com as melhores práticas de desenvolvimento web e integração MCP.**
